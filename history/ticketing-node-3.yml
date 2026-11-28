@@ -1,7 +1,7 @@
 url: $TICKETING_ARG2_ENDPOINT
 status: up
 code: 204
-responseTime: 185
-lastUpdated: 2026-11-27T23:04:25.339Z
+responseTime: 166
+lastUpdated: 2026-11-28T23:04:24.815Z
 startTime: 2026-04-14T15:07:59.120Z
 generator: Upptime <https://github.com/upptime/upptime>
